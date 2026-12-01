@@ -1,0 +1,730 @@
+
+
+
+
+
+/***********************************/
+/*            BODY                 */
+/***********************************/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #4d4539; 
+    color: #ab9b8e;            
+}
+
+/***********************************/
+/*            HEADER                 */
+/***********************************/
+
+header {
+    background-color: #4d4539;
+    color: #d2c9a5;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ab9b8e;
+}
+
+header h1 {
+    margin: 0;
+    color: #d2c9a5;
+}
+
+/***********************************/
+/*            HEADER NAV           */
+/***********************************/
+
+header nav {
+    margin-top: 10px;
+}
+
+header nav a {
+    color: #ae5d40;
+    text-decoration: none;
+    padding: 0 5px;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+    color: #ab9b8e;
+}
+
+/***********************************/
+/*            SECTION              */
+/***********************************/
+
+.section-title a {
+    color: #d2c9a5;
+    text-decoration: none;
+}
+
+.section-title a:hover {
+    text-decoration: underline;
+    color: #ab9b8e;
+}
+
+section {
+    padding: 20px;
+}
+
+/***********************************/
+/*            CLASS CONTAINER                */
+/***********************************/
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+/***********************************/
+/*            TITLE AND CONTENT                */
+/***********************************/
+
+.section-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #d2c9a5;
+}
+
+.content {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ab9b8e;
+}
+
+.content a {
+    color: #d2c9a5;
+}
+
+/***********************************/
+/*            SKILLS                 */
+/***********************************/
+
+.skill {
+    margin: 0;
+    padding-left: 20px;
+    color: #ab9b8e;
+}
+
+.subskill {
+    margin-left: 20px;
+    font-size: 0.95em;
+    color: #d2c9a5;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.skills-left {
+    flex: 1;
+    min-width: 300px;
+}
+
+.skills-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 300px;
+}
+
+.skills-column {
+    margin-bottom: 1rem;
+}
+
+h3 {
+    margin-bottom: 1em;
+    color: #d2c9a5;
+}
+
+/***********************************/
+/*            RESUME                 */
+/***********************************/
+
+.resume-item {
+    margin-bottom: 30px;
+}
+
+.resume-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid #ab9b8e;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.resume-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #d2c9a5;
+}
+
+.resume-header .company {
+    font-weight: normal;
+    font-size: 0.95rem;
+    color: #ab9b8e;
+}
+
+.resume-header .date {
+    font-weight: bold;
+    color: #d2c9a5;
+}
+
+.resume-bullets {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.resume-bullets li {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ab9b8e;
+    margin-bottom: 5px;
+}
+
+/***********************************/
+/*            FOOTER                 */
+/***********************************/
+
+.site-footer {
+    margin-top: 4rem;
+    padding: 2rem 1rem;
+    border-top: 1px solid #ab9b8e;
+    font-size: 0.875rem;
+    color: #ab9b8e;
+    opacity: 0.9;
+}
+
+.site-footer a {
+    color: #d2c9a5;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto 1.5rem auto;
+}
+
+.footer-label {
+    display: block;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.75rem;
+    margin-bottom: 0.25rem;
+    color: #ae5d40;
+}
+
+.footer-item p {
+    margin: 0;
+    line-height: 1.4;
+    color: #ab9b8e;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #ab9b8e;
+    opacity: 0.75;
+    margin: 0;
+}
+
+.contact-row {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    margin-top: 1rem;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-item .content {
+    margin: 0 0 0.4rem 0;
+}
+
+.contact-item .qr-frame {
+    margin-top: 0;
+}
+
+/***********************************/
+/*            PICS                 */
+/***********************************/
+
+.profile-pixel-art {
+    display: block;
+    width: 192px;
+    height: auto;
+    margin-bottom: 0.75rem;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+/***********************************/
+/*            ICONS                */
+/***********************************/
+
+.line-qr {
+    display: block;
+    width: 120px;
+    height: auto;
+    margin-top: 0.5rem;
+    background: #ffffff;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    background-color: #4d4539;
+    border: 2px solid #ab9b8e;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: transform 0.1s ease, border-color 0.15s ease;
+}
+
+.icon-btn:hover {
+    border-color: #d2c9a5;
+    transform: translateY(-2px);
+}
+
+.icon-btn:active {
+    transform: translateY(1px);
+}
+
+.pixel-icon {
+    display: block;
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+.qr-frame {
+    display: inline-block;
+    padding: 8px;
+    background-color: #4d4539;
+    border: 2px solid #ab9b8e;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    transition: transform 0.1s ease, border-color 0.15s ease;
+}
+
+.qr-frame:hover {
+    border-color: #d2c9a5;
+    transform: translateY(-2px);
+}
+
+.qr-frame .line-qr {
+    display: block;
+    width: 150px;
+    height: auto;
+    margin: 0;
+    background: #ffffff;
+    padding: 4px;
+    border-radius: 2px;
+}
+
+
+/***********************************/
+/*            PROJECTS                */
+/***********************************/
+
+.pixel-art-card {
+    display: inline-block;
+    padding: 10px;
+    background-color: #4d4539;
+    border: 2px solid #ab9b8e;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    margin-left: 0;
+    transition: transform 0.1s ease, border-color 0.15s ease;
+}
+
+.pixel-art-card:hover {
+    border-color: #d2c9a5;
+    transform: translateY(-2px);
+}
+
+.pixel-art-showcase {
+    display: block;
+    width: 192px;
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+/***********************************/
+/*       STORY   PAGES           */
+/***********************************/
+.story-container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.back-link {
+    color: #ae5d40;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.back-link:hover {
+    color: #d2c9a5;
+    text-decoration: underline;
+}
+
+.story-meta {
+    color: #ab9b8e;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.85;
+}
+
+.chapter-title {
+    color: #d2c9a5;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.story-body p {
+    line-height: 1.75;
+    margin-bottom: 1.25rem;
+}
+
+/***********************************/
+/*       STORY   PAGES   LINK CARDS  */
+/***********************************/
+
+.story-card {
+    display: block;
+    padding: 16px 20px;
+    margin-bottom: 1rem;
+    background-color: #4d4539;
+    border: 2px solid #ab9b8e;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: transform 0.1s ease, border-color 0.15s ease;
+}
+
+.story-card:hover {
+    border-color: #d2c9a5;
+    transform: translateY(-2px);
+}
+
+.story-card h3 {
+    margin: 0 0 4px 0;
+    color: #d2c9a5;
+}
+
+.story-card .story-tag {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #ae5d40;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+.story-card p {
+    margin: 0;
+    color: #ab9b8e;
+    line-height: 1.5;
+}
+
+
+/***********************************/
+/*       STORY   PAGES   LINK CARDS  */
+/***********************************/
+/* --- 75% STORY / 25% VOCABULARY SPLIT LAYOUT --- */
+/***********************************/
+
+.story-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 2.5rem;
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 24px;
+}
+
+/* Left Column: 75% */
+.story-main {
+    flex: 3; /* Takes 3 parts (75%) */
+    min-width: 0;
+}
+
+/* Highlighted vocabulary word inside the story text */
+.vocab-word {
+    color: #d2c9a5;
+    border-bottom: 1px dashed #ae5d40;
+}
+
+/* Right Column: 25% */
+.vocab-sidebar {
+    flex: 1; /* Takes 1 part (25%) */
+    min-width: 220px;
+    position: sticky;
+    top: 20px; /* Stays visible on screen as students scroll down */
+    padding: 16px;
+    background-color: #4d4539;
+    border: 2px solid #ab9b8e;
+    border-radius: 4px;
+}
+
+.vocab-sidebar h3 {
+    margin: 0 0 12px 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #ab9b8e;
+    font-size: .8rem;
+    color: #ae5d40;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.vocab-item {
+    margin-bottom: 14px;
+}
+
+.vocab-item:last-child {
+    margin-bottom: 0;
+}
+
+.vocab-term {
+    display: block;
+    font-weight: bold;
+    color: #d2c9a5;
+    margin-bottom: 2px;
+}
+
+.vocab-item p {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: #ab9b8e;
+}
+
+/* Stack neatly on mobile phones */
+@media (max-width: 768px) {
+    .story-layout {
+        flex-direction: column;
+    }
+
+    .vocab-sidebar {
+        position: static;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/***********************************/
+/*       ASIDE COLLAPSE */
+/***********************************/
+
+
+.vocab-item {
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(171, 155, 142, 0.25);
+}
+
+.vocab-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.vocab-term {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #d2c9a5;
+    list-style-position: inside;
+    user-select: none;
+}
+
+.vocab-term:hover {
+    color: #ae5d40;
+}
+
+.vocab-item p {
+    margin: 6px 0 0 0;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #ab9b8e;
+}
+
+.vocab-item .vocab-example {
+    margin-top: 4px;
+    color: #d2c9a5;
+    opacity: 0.88;
+}
+
+/* EMBED THE DROPDOWN IN A CHAPTER DROPDOWN */
+
+.chapter-group {
+    margin-bottom: 12px;
+    border: 1px solid rgba(171, 155, 142, 0.3);
+    border-radius: 4px;
+    padding: 6px 8px;
+}
+
+.chapter-vocab-title {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #ae5d40;
+    list-style-position: inside;
+    user-select: none;
+}
+
+.chapter-vocab-title:hover {
+    color: #d2c9a5;
+}
+
+/* Indenting words to their chapter */
+.chapter-vocab-list {
+    margin-top: 8px;
+    padding-left: 10px;
+    border-left: 2px solid rgba(174, 93, 64, 0.4);
+}
+
+
+
+
+
+/* DINOSAUR KIDS TO REMOVE */
+/*                         */
+/*                         */
+/*                         */
+/*                         */
+/*                         */
+/*                         */
+/*                         */
+/*                         */
+.dino-showcase {
+    margin-bottom: 36px;
+    padding-bottom: 28px;
+    border-bottom: 2px solid rgba(174, 93, 64, 0.45);
+}
+
+.dino-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.dino-header h2 {
+    color: #d2c9a5;
+    margin-bottom: 6px;
+}
+
+.dino-subtitle {
+    color: #ab9b8e;
+    font-style: italic;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* Keeps pixel art sharp at any size */
+.pixel-art {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+/* 3x2 Responsive Grid for the 6 Dino Plaques */
+.dino-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 700px) {
+    .dino-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.dino-card {
+    background-color: rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(210, 201, 165, 0.25);
+    border-radius: 6px;
+    padding: 14px 10px;
+    text-align: center;
+    transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.dino-card:hover {
+    transform: translateY(-4px);
+    border-color: #ae5d40;
+}
+
+.dino-card img {
+    width: 112px;
+    height: 112px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.dino-card h4 {
+    margin: 0 0 4px 0;
+    color: #d2c9a5;
+    font-size: 1rem;
+}
+
+.dino-role {
+    display: block;
+    font-size: 0.8rem;
+    color: #ae5d40;
+    font-weight: bold;
+}
+
+/* Side-by-side Group Banners */
+.dino-banners {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.dino-banner-box {
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(210, 201, 165, 0.25);
+    border-radius: 6px;
+    padding: 12px;
+    text-align: center;
+}
+
+.dino-banner-box img {
+    height: 220px;
+    width: auto;
+    display: block;
+    margin: 0 auto 8px auto;
+}
+
+.dino-banner-box figcaption {
+    font-size: 0.8rem;
+    color: #ab9b8e;
+}
