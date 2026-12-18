@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Student Portal - Jason Q</title>
+    <link rel="icon" type="image/png" href="../favicon1.png">
+    <link rel="stylesheet" href="../githubcss.css">
+    <script src="students-config.js"></script>
+    <script>
+        // Redirect back to login if no student is signed in
+        window.StudentPortal.requireAnyStudent('../students.html');
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Jason Q</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../writing.html">Writing</a>
+            <a href="../resume.html">Resume</a>
+            <a href="../teaching.html">English Teaching</a>
+            <a href="../skills.html">Skills</a>
+            <a href="../projects.html">Projects</a>
+            <a href="../zookids.html">Zoo Kids</a>
+            <a href="../students.html" class="active" aria-current="page">Students</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="container">
+
+                <!-- TOP BAR -->
+                <div class="student-topbar">
+                    <div>
+                        <h2 id="student-greeting" class="section-title">Welcome</h2>
+                        <p id="student-class-meta" class="student-meta">Loading your study space...</p>
+                    </div>
+                    <button type="button" id="logout-btn" class="student-btn student-btn-secondary">Log Out</button>
+                </div>
+
+                <!-- SECTION TABS -->
+                <div class="student-tabs" role="tablist" aria-label="Student sections">
+                    <button type="button" class="student-tab active" data-tab="dashboard" role="tab" aria-selected="true">Dashboard</button>
+                    <button type="button" class="student-tab" data-tab="vocab" role="tab" aria-selected="false">Vocabulary Cards</button>
+                    <button type="button" class="student-tab" data-tab="sentences" role="tab" aria-selected="false">Sentence Cards</button>
+                    <button type="button" class="student-tab" data-tab="worksheet" role="tab" aria-selected="false">Worksheets</button>
+                    <button type="button" class="student-tab" data-tab="story" role="tab" aria-selected="false">Stories</button>
+                </div>
+
+                <!-- TAB 1: DASHBOARD -->
+                <div id="panel-dashboard" class="student-panel active" role="tabpanel">
+                    <div id="teacher-note-box" class="dash-box" style="display: none;">
+                        <h3>Note from Jason</h3>
+                        <p id="teacher-note-text" class="content" style="font-size: 1rem; margin: 0;"></p>
+                    </div>
+
+                    <div id="dashboard-grid" class="dashboard-grid"></div>
+
+                    <div class="dash-box">
+                        <h3>This Week's Goals</h3>
+                        <ul id="weekly-goals-list" class="dash-checklist"></ul>
+                    </div>
+
+                    <div class="dash-box">
+                        <h3>Games &amp; Projects</h3>
+                        <div id="projects-container"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: VOCABULARY CARDS -->
+                <div id="panel-vocab" class="student-panel" role="tabpanel">
+                    <div class="card-toolbar">
+                        <div>
+                            <h2 class="section-title" style="margin-bottom: 4px;">Vocabulary Cards</h2>
+                            <p class="student-meta">Click any card to flip it. Progress: <strong id="vocab-progress" style="color: #d2c9a5;">0 / 0 Mastered</strong></p>
+                        </div>
+                        <div class="card-toolbar-actions">
+                            <button type="button" class="student-btn student-btn-secondary" id="vocab-flip-all">Flip All</button>
+                            <button type="button" class="student-btn student-btn-secondary" id="vocab-shuffle">Shuffle</button>
+                            <button type="button" class="student-btn student-btn-secondary" id="vocab-reset">Reset</button>
+                        </div>
+                    </div>
+                    <div id="vocab-grid" class="study-card-grid"></div>
+                </div>
+
+                <!-- TAB 3: SENTENCE CARDS -->
+                <div id="panel-sentences" class="student-panel" role="tabpanel">
+                    <div class="card-toolbar">
+                        <div>
+                            <h2 class="section-title" style="margin-bottom: 4px;">Sentence Cards</h2>
+                            <p class="student-meta">Try saying the English sentence from the pattern &amp; prompt first, then click to flip.</p>
+                        </div>
+                        <div class="card-toolbar-actions">
+                            <button type="button" class="student-btn student-btn-secondary" id="sent-flip-all">Flip All</button>
+                            <button type="button" class="student-btn student-btn-secondary" id="sent-shuffle">Shuffle</button>
+                            <button type="button" class="student-btn student-btn-secondary" id="sent-reset">Reset</button>
+                        </div>
+                    </div>
+                    <div id="sentence-grid" class="sentence-card-grid"></div>
+                </div>
+
+                <!-- TAB 4: WORKSHEETS -->
+                <div id="panel-worksheet" class="student-panel" role="tabpanel">
+                    <div id="worksheet-switcher" class="item-switcher"></div>
+                    <div id="worksheet-container"></div>
+                </div>
+
+                <!-- TAB 5: STORIES -->
+                <div id="panel-story" class="student-panel" role="tabpanel">
+                    <div id="story-switcher" class="item-switcher"></div>
+                    <div id="story-container"></div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-item">
+                <span class="footer-label">Hosting &amp; Stack</span>
+                <p>Currently just HTML &amp; CSS as I learn and host on <a href="https://pages.github.com/">GitHub Pages</a>.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Color Palette</span>
+                <p><a href="https://lospec.com/palette-list/lost-century">Lost Century</a> from Lospec.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Typography</span>
+                <p>I will make the font, coming soon.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Art &amp; Assets</span>
+                <p>I make all the pixel art and icons in <a href="https://www.aseprite.org/">Aseprite</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="portal.js"></script>
+
+</body>
+</html>

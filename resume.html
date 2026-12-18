@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Jason Q - Resume</title>
+    <link rel="icon" type="image/png" href="favicon1.png">
     <link rel="stylesheet" href="githubcss.css">
 </head>
 
@@ -13,165 +14,352 @@
     <header>
         <h1>Jason Q</h1>
         <nav>
-            <a href="index.html">Home</a> | 
-            <a href="writing.html">Writing</a> | 
-            <a href="video.html">Video</a> | 
-            <a href="resume.html">Resume</a> | 
-            <a href="teaching.html">English Teaching</a> | 
-            <a href="chinese.html">中文</a>
+            <a href="index.html">Home</a>
+            <a href="writing.html">Writing</a>
+            <a href="resume.html" class="active" aria-current="page">Resume</a>
+            <a href="teaching.html">English Teaching</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="zookids.html">Zoo Kids</a>
+            <a href="students.html">Students</a>
         </nav>
     </header>
 
-    <section class="container">
+    <main>
+        <section>
+            <div class="container">
 
-        <h2 class="section-title">Education</h2>
+                <div class="lang-card-wrapper">
+                    <input type="radio" name="resume-lang" id="lang-en" class="lang-radio" checked>
+                    <input type="radio" name="resume-lang" id="lang-cn" class="lang-radio">
 
-        <br><br>
-        
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>BA History <span class="company">| Stony Brook University</span></h3>
+                    <div class="lang-toggle" role="group" aria-label="Language switch">
+                        <label for="lang-en" class="lang-btn lang-btn-en">EN</label>
+                        <span class="lang-sep">/</span>
+                        <label for="lang-cn" class="lang-btn lang-btn-cn">中文</label>
+                    </div>
+
+                    <div class="home-card">
+
+                        <!-- ==================== ENGLISH VERSION ==================== -->
+                        <div class="lang-panel lang-panel-en">
+
+                            <h2 class="section-title">Education</h2>
+
+                            <br><br>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>BA History <span class="company">| Stony Brook University</span></h3>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Top 1% of schools and #1 public school in New York.</li>
+                                    <li>Studied the historiography of the Weimar Republic and modern French sociological thought.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>AA <span class="company">| Farmingdale State College</span></h3>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Studied wide range of classes to find what interests me.</li>
+                                </ul>
+                            </div>
+
+                            <h2 class="section-title">My Work Experience</h2>
+                            <br><br>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>English Tutor <span class="company">| Independent</span></h3>
+                                    <span class="date">2011&ndash;2026</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Create personalized curriculum.</li>
+                                    <li>Provide a calm, patient, and understanding learning environment.</li>
+                                    <li>Plan for the long term, rather than focusing purely on immediate results.</li>
+                                    <li>Had students of all ages and all abilities from a wide variety of countries.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>English Teacher <span class="company">| Ding Jin Jr. High School</span></h3>
+                                    <span class="date">2026</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Design and create the curriculum for classes from conversation and test taking classes to bilingual classes with an American textbook.</li>
+                                    <li>I wrote the American textbook.</li>
+                                    <li>Work with Chinese speaking teachers to coordinate the student's learning path to align with the trajectory of my immersive English classes.</li>
+                                    <li>Engage students and challenge them to speak and use English, especially with the vocabulary and grammar they have been learning in their other classes.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>Marketing Copywriter<span class="company"> | SleekStrip</span></h3>
+                                    <span class="date">2025</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Wrote social media copy and promotional content to humanize the company and brand voice.</li>
+                                    <li>Learned from the product team to align marketing messaging with releases, updates, and customer questions and concerns.</li>
+                                    <li>Researched the industry in order to speak in a voice that resonates with the target audience.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>Senior Underwriter <span class="company">| Merrick Bank</span></h3>
+                                    <span class="date">2016&ndash;2024</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Daily duties included ensuring accuracy of online applications in the database, daily reports to send to the team, ad hoc reports and projects, and assist the underwriting team as needed.</li>
+                                    <li>Responsibilities included reviewing low risk and high-risk merchants while escalating potential risk issues, evaluating provided documents to ensure compliance and business stability, and build and maintain relationships with our partner sales organizations.</li>
+                                    <li>Reviewed bank statements, processing statements, financial statements, and other provided documentation to support high risk merchant approvals.</li>
+                                    <li>Studied bank policy and bank risk comfort levels to accurately assess incoming merchants with a wide variety of business models.</li>
+                                    <li>Pulled documentation to backfill accounts for CIP and KYC purposes such as OFAC, TLO, TIN, MATCH, D&amp;B, and many others.</li>
+                                    <li>Navigated mainframe systems such as FDR and TSYS to analyze and review merchant processing activity to identify trends, anomalies, or compliance issues.</li>
+                                    <li>Studied card brand and federal rules to apply the new standards to the underwriting process.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>Web Marketer <span class="company">| Property Room</span></h3>
+                                    <span class="date">2016</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Took pictures of incoming items to be auctioned and uploaded them to the website.</li>
+                                    <li>Catalogued the inventory, created descriptions, helped the packing station load shipments.</li>
+                                    <li>Helped customers with large orders and familiarized myself with each department in order to be placed where needed.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>English Teacher <span class="company">| Judy's</span></h3>
+                                    <span class="date">2014&ndash;2016</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Taught students who were taking the major English tests, utilizing my experience from Korea in TOEFL, TOEIC, BULATS, IELTS, and Versant.</li>
+                                    <li>Became the go-to teacher for students with little to no experience with a foreign teacher due to my patience, understanding, and non-judgemental teaching style.</li>
+                                    <li>Prepared daily work, graded tests, and adapted to the school's teaching style and expectations.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>Tax Department / Corporate Trainer <span class="company">| Nationwide Court Services</span></h3>
+                                    <span class="date">2013&ndash;2014</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Built a Title and Foreclosure tax department. Some duties included finding tax information on houses throughout New York, exemptions such as STAR, any water or well information, and any liens or judgements on the property.</li>
+                                    <li>Interviewed and trained several new employees for the department in database navigation, form typing, and tax research skills.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>English Teacher <span class="company">| EDUK</span></h3>
+                                    <span class="date">2011&ndash;2012</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Designed a curriculum around the books provided by the school for each level.</li>
+                                    <li>Prepared daily coursework and graded tests.</li>
+                                    <li>Became experienced in teaching tests such as TOEFL, TOEIC, BULATS, and Versant. </li>
+                                    <li>Taught advanced classes for programmers at Continental, as well as multiple classes for Icheon city government employees.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>Package Handler <span class="company"> | FedEx</span></h3>
+                                    <span class="date">2008&ndash;2009, 2010&ndash;2011</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>Required to work well on a team and worked each station at the facility. Was placed where needed from unloading trucks at the bay, dividing routes at the sorting station, to helping to set up delivery trucks.</li>
+                                    <li>Always at work on time with start times as early as 2:30am while being a full time student at Stony Brook University.</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <!-- ==================== CHINESE TRANSLATION ==================== -->
+                        <div class="lang-panel lang-panel-cn" lang="zh-Hant">
+
+                            <h2 class="section-title">(我需要用 AI，因為這類的字我大部分都不認識。)
+                                <br>
+                                <br>
+                                學歷 
+                            </h2>
+
+                            <br><br>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>歷史學士 <span class="company">| 紐約州立大學石溪分校（Stony Brook University）</span></h3>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>名列全球前 1% 大學，並為紐約州排名第一的公立大學。</li>
+                                    <li>主修威瑪共和國史學史及現代法國社會學思想。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>副學士（AA） <span class="company">| 法明代爾州立學院（Farmingdale State College）</span></h3>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>廣泛修習各領域課程，藉此探索自己的興趣與方向。</li>
+                                </ul>
+                            </div>
+
+                            <h2 class="section-title">工作經歷</h2>
+                            <br><br>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>英文家教 <span class="company">| 自由接案</span></h3>
+                                    <span class="date">2011&ndash;2026</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>依每位學生的需求量身規劃專屬課程與教材。</li>
+                                    <li>營造輕鬆、有耐心且能同理學生的學習環境。</li>
+                                    <li>重視長期的語言實力養成，而不只追求短期速成。</li>
+                                    <li>教學對象涵蓋來自各國、不同年齡層與各種英文程度的學生。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>英文教師 <span class="company">| 鼎金國中（Ding Jin Jr. High School）</span></h3>
+                                    <span class="date">2026</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>規劃並設計多元課程，涵蓋會話課、考試準備班，以及使用美式教科書的雙語課程。</li>
+                                    <li>雙語課程所使用的美式教科書由本人親自編寫。</li>
+                                    <li>與中籍老師密切配合，協調學生的學習進度，讓校內課程與我的全英語沉浸式課堂方向一致。</li>
+                                    <li>引導並鼓勵學生主動開口說英文，特別著重讓他們實際運用在其他課堂上學到的單字與文法。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>行銷文案撰寫 <span class="company">| SleekStrip</span></h3>
+                                    <span class="date">2025</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>撰寫社群貼文與行銷推廣文案，讓品牌形象與語氣更有溫度、更貼近人群。</li>
+                                    <li>向產品團隊深入請益，確保行銷訊息與新品上市、產品更新及消費者的疑問和需求保持一致。</li>
+                                    <li>深入研究產業趨勢，以能引起目標客群共鳴的語調進行品牌溝通。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>資深風險審核專員 <span class="company">| Merrick Bank</span></h3>
+                                    <span class="date">2016&ndash;2024</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>日常工作包含確保資料庫中線上申請案件的正確性、寄送每日團隊報表、製作臨時專案報告，並隨時支援審核團隊的各項需求。</li>
+                                    <li>負責審核低風險與高風險商戶並即時上報潛在風險、評估申請文件以確保符合法規及營運穩定性，同時與合作業務機構建立並維繫良好關係。</li>
+                                    <li>審閱銀行對帳單、刷卡交易明細、財務報表及各項佐證文件，作為高風險商戶核准評估的依據。</li>
+                                    <li>深入研讀銀行政策與風險承受度，以精準評估各種不同商業模式的新進商戶。</li>
+                                    <li>因應客戶身分確認（CIP）與認識客戶（KYC）規範，透過 OFAC、TLO、TIN、MATCH、鄧白氏（D&amp;B）等系統調閱文件並補齊帳戶資料。</li>
+                                    <li>操作 FDR、TSYS 等大型主機系統，分析並檢視商戶交易紀錄，以辨識趨勢、異常狀況或合規問題。</li>
+                                    <li>持續研讀發卡組織規範與美國聯邦法規，並將最新標準落實於審核流程之中。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>網路行銷專員 <span class="company">| Property Room</span></h3>
+                                    <span class="date">2016</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>拍攝即將拍賣的進貨商品照片並上傳至網站。</li>
+                                    <li>建立庫存目錄、撰寫商品介紹，並協助包裝區裝載出貨包裹。</li>
+                                    <li>協助處理客戶的大宗訂單，並主動熟悉各部門作業流程，隨時支援人力最需要的崗位。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>英文教師 <span class="company">| Judy's</span></h3>
+                                    <span class="date">2014&ndash;2016</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>運用先前在韓國累積的教學經驗，指導準備各類主要英文檢定的學生，涵蓋托福（TOEFL）、多益（TOEIC）、劍橋博思（BULATS）、雅思（IELTS）及 Versant。</li>
+                                    <li>憑藉耐心、同理心與不帶批判的教學風格，成為很少甚至從未接觸過外師的學生最信任的首選老師。</li>
+                                    <li>負責每日課堂準備與測驗批改，並積極配合學校的教學風格與期許。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>稅務部門專員／企業培訓師 <span class="company">| Nationwide Court Services</span></h3>
+                                    <span class="date">2013&ndash;2014</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>建立不動產產權與法拍稅務部門，業務包含查詢全紐約州房屋的稅務資料、STAR 等減免資格、自來水或水井相關資訊，以及不動產上的留置權或法院判決紀錄。</li>
+                                    <li>負責面試並培訓部門多位新進員工，教授資料庫操作、表單繕打及稅務調查技巧。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>英文教師 <span class="company">| EDUK</span></h3>
+                                    <span class="date">2011&ndash;2012</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>依據學校為各程度提供的教材，規劃對應的課程內容。</li>
+                                    <li>負責日常教材準備與考卷批改。</li>
+                                    <li>累積豐富的檢定教學經驗，涵蓋托福（TOEFL）、多益（TOEIC）、BULATS 及 Versant 等考試。</li>
+                                    <li>曾為德國馬牌集團（Continental）的工程師教授進階英文班，也為韓國利川市政府（Icheon）公務員開設多個英文課程。</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-header">
+                                    <h3>理貨員 <span class="company">| 聯邦快遞（FedEx）</span></h3>
+                                    <span class="date">2008&ndash;2009、2010&ndash;2011</span>
+                                </div>
+                                <ul class="resume-bullets">
+                                    <li>重視團隊合作並熟悉場站內的每一個工作崗位，依現場調度支援從月台卸貨、分揀區依路線分類，到協助配送貨車裝車等各項作業。</li>
+                                    <li>在紐約州立大學石溪分校全職就讀期間，即使早班必須在凌晨 2:30 上班，依然始終準時出勤。</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
             </div>
-            <ul class="resume-bullets">
-                <li>Top 1% of schools and #1 public school in New York.</li>
-                <li>Studied the historiography of the Weimar Republic and modern French sociological thought.</li>
-            </ul>
-        </div>
+        </section>
+    </main>
 
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>AA <span class="company">| Farmingdale State College</span></h3>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-item">
+                <span class="footer-label">Hosting &amp; Stack</span>
+                <p>Currently just HTML &amp; CSS as I learn and host on <a href="https://pages.github.com/">GitHub Pages</a>.</p>
             </div>
-            <ul class="resume-bullets">
-                <li>Studied wide range of classes to find what interests me.</li>
-            </ul>
-        </div>
-
-
-
-
-
-        
-        <h2 class="section-title">My Work Experience</h2>
-        <br><br>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>English Tutor <span class="company">| Independent</span></h3>
-                <span class="date">2011&ndash;2026</span>
+            <div class="footer-item">
+                <span class="footer-label">Color Palette</span>
+                <p><a href="https://lospec.com/palette-list/lost-century">Lost Century</a> from Lospec.</p>
             </div>
-            <ul class="resume-bullets">
-                <li>Create personalized curriculum.</li>
-                <li>Provide a calm, patient, and understanding learning environment.</li>
-                <li>Plan for the long term, rather than focusing purely on immediate results.</li>
-                <li>Had students of all ages and all abilites from a wide variety of countries.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>English Teacher <span class="company">| Ding Jin Jr. High School</span></h3>
-                <span class="date">2026</span>
+            <div class="footer-item">
+                <span class="footer-label">Typography</span>
+                <p>I will make the font, coming soon.</p>
             </div>
-            <ul class="resume-bullets">
-                <li>Design and create the curriculum for classes from conversation and test taking classes to bilingual classes with an American textbook.</li>
-                <li>I wrote the American textbook.</li>
-                <li>Work with Chinese speaking teachers to coordinate the student's learning path to align with the trajectory of my immersive English classes.</li>
-                <li>Engage students and challenge them to speak and use English, especially with the vocabulary and grammar they have been learning in their other classes.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>Marketing Copywriter<span class="company"> | SleekStrip</span></h3>
-                <span class="date">2025</span>
+            <div class="footer-item">
+                <span class="footer-label">Art &amp; Assets</span>
+                <p>I make all the pixel art and icons in <a href="https://www.aseprite.org/">Aseprite</a>.</p>
             </div>
-            <ul class="resume-bullets">
-                <li>Wrote social media copy and promotional content to humanize the company and brand voice.</li>
-                <li>Learned from the product team to align marketing messaging with releases, updates, and customer questions and concerns.</li>
-                <li>Researched the industry in order to speak in a voice that resonates with the target audience.</li>
-            </ul>
         </div>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>Senior Underwriter <span class="company">| Merrick Bank</span></h3>
-                <span class="date">2016&ndash;2024</span>
-            </div>
-            <ul class="resume-bullets">
-                <li>Daily duties included ensuring accuracy of online applications in the database, daily reports to send to the team, ad hoc reports and projects, and assist the underwriting team as needed.</li>
-                <li>Responsibilities included reviewing low risk and high-risk merchants while escalating potential risk issues, evaluating provided documents to ensure compliance and business stability, and build and maintain relationships with our partner sales organizations.</li>
-                <li>Reviewed bank statements, processing statements, financial statements, and other provided documentation to support high risk merchant approvals.</li>
-                <li>Studied bank policy and bank risk comfort levels to accurately assess incoming merhants with a wide variety of business models.</li>
-                <li>Pulled documentation to backfill accounts for CIP and KYC purposes such as OFAC, TLO, TIN, MATCH, D&B, and many others.</li>
-                <li>Navigated mainframe systems such as FDR and TSYS to analyze and review merchant processing activity to indetify trends, anomalies, or compliance issues.</li>
-                <li>Studied card brand and federal rules to apply the new standards to the underwriting process.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>Web Marketer <span class="company">| Property Room</span></h3>
-                <span class="date">2016</span>
-            </div>
-            <ul class="resume-bullets">
-                <li>Took pictures of incoming items to be auctioned and uploaded them to the website.</li>
-                <li>Catalogued the inventory, created descriptions, helped the packing station load shipments.</li>
-                <li>Helped customers with large orders and familiarized myself with each department in order to be placed where needed.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>English Teacher <span class="company">| Judy's</span></h3>
-                <span class="date">2014&ndash;2016</span>
-            </div>
-            <ul class="resume-bullets">
-                <li>Taught students who were taking the major English tests, utilizing my experience from Korea in TOEFL, TOEIC, BULATS, IELTS, and Versant.</li>
-                <li>Became the go-to teacher for students with little to no experience with a foreign teacher due to my patience, understanding, and non-judgemental teaching style.</li>
-                <li>Prepared daily work, graded tests, and adapted to the school's teaching style and expectations.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>Tax Department / Corporate Trainer <span class="company">| Nationwide Court Services</span></h3>
-                <span class="date">2013&ndash;2014</span>
-            </div>
-            <ul class="resume-bullets">
-                <li>Built a Title and Foreclosure tax department. Some duties included finding tax information on houses throughout New York, exemptions such as STAR, any water or well information, and any liens or judgements on the property.</li>
-                <li>Interviewed and trained several new employees for the department in database navigation, form typing, and tax research skills.</li>
-            </ul>
-        </div>
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>English Teacher <span class="company">| EDUK</span></h3>
-                <span class="date">2011&ndash;2012</span>
-            </div>
-            <ul class="resume-bullets">
-                <li>Designed a curriculum around the books provided by the school for each level.</li>
-                <li>Prepared daily coursework and graded tests.</li>
-                <li>Became experienced in teaching tests such as TOEFL, TOEIC, BULATS, and Versant. </li>
-                <li>Taught advanced classes for programmers at Continental, as well as multiple classes for Icheon city government employees.</li>
-            </ul>
-        </div>
-
-
-        <div class="resume-item">
-            <div class="resume-header">
-                <h3>Package Handler <span class="company"> | FedEx</span></h3>
-                <span class="date">2008&ndash;2009, 2010&dash;2011</span>
-            </div>
-            <ul class="resume-bullets">
-                <li>Required to work well on a team and worked each station at the facility. Was placed where needed from unloading trucks at the bay, dividing routes at the sorting station, to helping to set up delivery trucks.</li>
-                <li>Always at work on time with start times as early as 2:30am while being a full time student at Stony Brook University.</li>
-            </ul>
-        </div>
-
-        <br><br><br>
-
-    </section>
+    </footer>
 
 </body>
 </html>

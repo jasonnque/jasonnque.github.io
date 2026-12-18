@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Jason Q - Zoo Kids</title>
+    <link rel="stylesheet" href="githubcss.css">
+    <link rel="icon" type="image/png" href="favicon1.png">
+</head>
+
+<body>
+
+    <header>
+        <h1>Jason Q</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="writing.html">Writing</a>
+            <a href="resume.html">Resume</a>
+            <a href="teaching.html">English Teaching</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="zookids.html" class="active" aria-current="page">Zoo Kids</a>
+            <a href="students.html">Students</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="zoo-showcase">
+            <div class="zoo-header">
+                <h2>Official Zoo Kids Team</h2>
+                <p class="zoo-subtitle">The wildest, coolest Zoo Squad on earth. Click anyone to meet them!</p>
+            </div>
+
+            <!-- 6 PIXEL ART PLAQUES -->
+            <div class="zoo-grid" id="zoo-grid">
+                <div class="zoo-card selected" data-zoo="zookeeper" tabindex="0" role="button" aria-label="Meet Zookeeper">
+                    <img src="zookeeper.png" alt="Zookeeper" class="pixel-art">
+                    <h4>Zookeeper</h4>
+                    <span class="zoo-role">Animal Protector</span>
+                    <span class="zoo-tap-hint">Click to meet!</span>
+                </div>
+
+                <div class="zoo-card" data-zoo="dolphin" tabindex="0" role="button" aria-label="Meet Dolphin">
+                    <img src="zoodolphin.png" alt="Dolphin" class="pixel-art">
+                    <h4>Dolphin</h4>
+                    <span class="zoo-role">Splash Champion</span>
+                    <span class="zoo-tap-hint">Click to meet!</span>
+                </div>
+
+                <div class="zoo-card" data-zoo="fox" tabindex="0" role="button" aria-label="Meet Fox">
+                    <img src="zoofox.png" alt="Fox" class="pixel-art">
+                    <h4>Fox</h4>
+                    <span class="zoo-role">Sneaky &amp; Fluffy</span>
+                    <span class="zoo-tap-hint">Click to meet!</span>
+                </div>
+
+                <div class="zoo-card" data-zoo="penguin" tabindex="0" role="button" aria-label="Meet Penguin">
+                    <img src="zoopenguin.png" alt="Penguin" class="pixel-art">
+                    <h4>Penguin</h4>
+                    <span class="zoo-role">Fancy Waddle</span>
+                    <span class="zoo-tap-hint">Click to meet!</span>
+                </div>
+
+                <div class="zoo-card" data-zoo="koala" tabindex="0" role="button" aria-label="Meet Koala">
+                    <img src="zookoala.png" alt="Koala" class="pixel-art">
+                    <h4>Koala</h4>
+                    <span class="zoo-role">Professional Napper</span>
+                    <span class="zoo-tap-hint">Click to meet!</span>
+                </div>
+
+                <div class="zoo-card" data-zoo="visitor" tabindex="0" role="button" aria-label="Meet Visitor">
+                    <img src="zoovisitor.png" alt="Visitor" class="pixel-art">
+                    <h4>Visitor</h4>
+                    <span class="zoo-role">Lost Without a Map</span>
+                    <span class="zoo-tap-hint">Click to meet!</span>
+                </div>
+            </div>
+
+            <!-- CHARACTER SPOTLIGHT PANEL -->
+            <div class="zoo-spotlight" id="zoo-spotlight" aria-live="polite">
+                <img id="spot-img" src="zookeeper.png" alt="Zookeeper" class="pixel-art zoo-spotlight-art">
+                <div class="zoo-spotlight-body">
+                    <h3 id="spot-name">Zookeeper</h3>
+                    <p id="spot-quote" class="zoo-quote">"Welcome to the zoo! Please do NOT pet the animals."</p>
+                    <div class="zoo-stats">
+                        <span><strong>Zone:</strong> <span id="spot-zone">Main Gate &amp; Snack Barn</span></span>
+                        <span><strong>Favorite Snack:</strong> <span id="spot-snack">Doritos</span></span>
+                        <span><strong>Superpower:</strong> <span id="spot-power">Knows everything about the animals at the zoo.</span></span>
+                    </div>
+                    <p id="spot-fact" class="zoo-fact">Fun Fact: A real zookeeper prepares special meals, cleans habitats, and checks that every animal stays healthy and happy.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RANDOMIZED ZOO FACTS TRIVIA QUIZ (42 REAL FACTS ACROSS 7 TOPICS) -->
+        <section class="zoo-trivia-wrap" aria-label="Zoo Facts Trivia Quiz">
+            <div class="zoo-trivia-box">
+                <div class="zoo-trivia-top">
+                    <div>
+                        <h3>Zoo Facts Trivia Challenge</h3>
+                        <p class="zoo-subtitle" style="text-align: left; font-style: normal;">Test your knowledge of zookeepers, dolphins, foxes, koalas, penguins, visitors, and zoos! Questions and choices are randomized every round.</p>
+                    </div>
+                    <div class="zoo-trivia-controls">
+                        <select id="trivia-topic" class="zoo-select" aria-label="Choose trivia topic">
+                            <option value="all">All Topics (42 Qs)</option>
+                            <option value="zookeeper">Zookeepers (6)</option>
+                            <option value="dolphin">Dolphins (6)</option>
+                            <option value="fox">Foxes (6)</option>
+                            <option value="koala">Koalas (6)</option>
+                            <option value="penguin">Penguins (6)</option>
+                            <option value="visitor">Zoo Visitors (6)</option>
+                            <option value="zoo">Zoos in General (6)</option>
+                        </select>
+                        <select id="trivia-length" class="zoo-select" aria-label="Choose number of questions">
+                            <option value="10">10 Questions</option>
+                            <option value="20">20 Questions</option>
+                            <option value="all">All in Topic</option>
+                        </select>
+                        <button type="button" id="trivia-shuffle-btn" class="student-btn student-btn-secondary" style="padding: 6px 12px; font-size: 0.88rem;">New Random Round</button>
+                    </div>
+                </div>
+
+                <div class="zoo-trivia-status">
+                    <span id="trivia-topic-pill" class="zoo-topic-pill"></span>
+                    <span id="trivia-progress">Question 1 of 10 &bull; Score: 0</span>
+                </div>
+
+                <div id="trivia-stage"></div>
+            </div>
+        </section>
+
+        <!-- CLASS STORY -->
+        <div class="writing-grid">
+            <a href="writing/youre-welcome-earth.html" class="story-card">
+                <h3>You're Welcome, Earth</h3>
+                <p>A very true autobiography of the smartest, fastest, and strongest secret spy on earth.</p>
+                <span class="read-more">Read Story &rarr;</span>
+            </a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-item">
+                <span class="footer-label">Hosting &amp; Stack</span>
+                <p>Currently just HTML &amp; CSS as I learn and host on <a href="https://pages.github.com/">GitHub Pages</a>.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Color Palette</span>
+                <p><a href="https://lospec.com/palette-list/lost-century">Lost Century</a> from Lospec.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Typography</span>
+                <p>I will make the font, coming soon.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Art &amp; Assets</span>
+                <p>I make all the pixel art and icons in <a href="https://www.aseprite.org/">Aseprite</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const ZOO_TEAM = {
+                zookeeper: {
+                    name: 'Zookeeper',
+                    img: 'zookeeper.png',
+                    role: 'Animal Protector',
+                    quote: '"Welcome to the zoo! Please do NOT pet the animals."',
+                    zone: 'Main Gate & Snack Barn',
+                    snack: 'Doritos',
+                    power: 'Knows everything about the animals at the zoo.',
+                    fact: 'Fun Fact: Real zookeepers prepare custom meals, design fun puzzles for animals, and keep everyone safe and healthy.'
+                },
+                dolphin: {
+                    name: 'Dolphin',
+                    img: 'zoodolphin.png',
+                    role: 'Splash Champion',
+                    quote: '"Watch this flip! Wait, did I just splash the whole front row?"',
+                    zone: 'Sunset Lagoon',
+                    snack: 'Crunchy Silver Fish',
+                    power: 'Turbo Backflip',
+                    fact: 'Fun Fact: Dolphins are super smart—they even have special signature whistles that work like their own names!'
+                },
+                fox: {
+                    name: 'Fox',
+                    img: 'zoofox.png',
+                    role: 'Sneaky & Fluffy',
+                    quote: '"Did someone drop a sandwich? Don\'t worry, I\'ll guard it..."',
+                    zone: 'Golden Meadow',
+                    snack: 'Sweet Berries',
+                    power: 'Silent Paws',
+                    fact: 'Fun Fact: Foxes use their big bushy tails like warm blankets in the winter and to help them balance when they leap!'
+                },
+                penguin: {
+                    name: 'Penguin',
+                    img: 'zoopenguin.png',
+                    role: 'Fancy Waddle',
+                    quote: '"I put on my best black and white tuxedo just for English class today."',
+                    zone: 'Snowflake Cove',
+                    snack: 'Chilly Sardines',
+                    power: 'Belly Slide 3000',
+                    fact: 'Fun Fact: Penguins cannot fly in the sky, but underwater they zoom around quickly and easily.'
+                },
+                koala: {
+                    name: 'Koala',
+                    img: 'zookoala.png',
+                    role: 'Professional Napper',
+                    quote: '"I\'m not sleeping in class... I\'m just thinking with my eyes closed."',
+                    zone: 'Sleepy Tree Grove',
+                    snack: 'Fresh Eucalyptus Leaf',
+                    power: '20 Hour Power Nap',
+                    fact: 'Fun Fact: Koalas sleep up to 18 to 20 hours every single day because eucalyptus leaves take lots of energy to digest!'
+                },
+                visitor: {
+                    name: 'Visitor',
+                    img: 'zoovisitor.png',
+                    role: 'Lost Without a Map',
+                    quote: '"Cool cap? Check. Big backpack? Check. Now which exhibit should I go to first?"',
+                    zone: 'Everywhere',
+                    snack: 'Popcorn & Ice Cream',
+                    power: 'Taking 100 Photos',
+                    fact: 'Fun Fact: Visitors visit places!'
+                }
+            };
+
+            /* ---------- 1. CHARACTER SPOTLIGHT ---------- */
+            const cards = document.querySelectorAll('.zoo-card');
+            const spotImg = document.getElementById('spot-img');
+            const spotName = document.getElementById('spot-name');
+            const spotQuote = document.getElementById('spot-quote');
+            const spotZone = document.getElementById('spot-zone');
+            const spotSnack = document.getElementById('spot-snack');
+            const spotPower = document.getElementById('spot-power');
+            const spotFact = document.getElementById('spot-fact');
+
+            function selectCharacter(id) {
+                const c = ZOO_TEAM[id];
+                if (!c) return;
+
+                cards.forEach(function (card) {
+                    card.classList.toggle('selected', card.dataset.zoo === id);
+                });
+
+                spotImg.src = c.img;
+                spotImg.alt = c.name;
+                spotName.textContent = c.name + ' \u2014 ' + c.role;
+                spotQuote.textContent = c.quote;
+                spotZone.textContent = c.zone;
+                spotSnack.textContent = c.snack;
+                spotPower.textContent = c.power;
+                spotFact.textContent = c.fact;
+            }
+
+            cards.forEach(function (card) {
+                card.addEventListener('click', function () {
+                    selectCharacter(card.dataset.zoo);
+                });
+                card.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        selectCharacter(card.dataset.zoo);
+                    }
+                });
+            });
+
+            selectCharacter('zookeeper');
+
+            /* ---------- 2. RANDOMIZED ZOO FACTS TRIVIA (42 QUESTIONS) ---------- */
+            const TOPIC_META = {
+                zookeeper: { label: 'Zookeepers', img: 'zookeeper.png' },
+                dolphin:   { label: 'Dolphins', img: 'zoodolphin.png' },
+                fox:       { label: 'Foxes', img: 'zoofox.png' },
+                koala:     { label: 'Koalas', img: 'zookoala.png' },
+                penguin:   { label: 'Penguins', img: 'zoopenguin.png' },
+                visitor:   { label: 'Zoo Visitors', img: 'zoovisitor.png' },
+                zoo:       { label: 'Zoos in General', img: 'zookeeper.png' }
+            };
+
+            const TRIVIA_BANK = [
+                // ===== ZOOKEEPERS (6) =====
+                {
+                    topic: 'zookeeper',
+                    q: 'What is "enrichment" that zookeepers make for animals?',
+                    choices: [
+                        'Puzzles, scents, and toys that keep animals mentally and physically active',
+                        'Extra candy given before bedtime',
+                        'Loud music played all night long',
+                        'Tiny hats for animals to wear'
+                    ],
+                    answer: 'Puzzles, scents, and toys that keep animals mentally and physically active',
+                    fact: 'Enrichment encourages natural behaviors like foraging, climbing, and problem-solving so animals never get bored.'
+                },
+                {
+                    topic: 'zookeeper',
+                    q: 'Why do zookeepers carefully weigh and measure each animal\'s food?',
+                    choices: [
+                        'To make sure every animal gets the exact nutrition it needs to stay healthy',
+                        'Because the kitchen scale is broken',
+                        'To make all animals eat the exact same meal',
+                        'So the food fits inside tiny bowls'
+                    ],
+                    answer: 'To make sure every animal gets the exact nutrition it needs to stay healthy',
+                    fact: 'Zoo nutritionists and keepers plan custom diets based on each animal\'s species, age, and health.'
+                },
+                {
+                    topic: 'zookeeper',
+                    q: 'Why do zookeepers train animals to hold out a paw or open their mouth on cue?',
+                    choices: [
+                        'So vets can check their health calmly without causing stress',
+                        'So the animals can do circus tricks for money',
+                        'Because animals like shaking hands with strangers',
+                        'To teach them how to count to ten'
+                    ],
+                    answer: 'So vets can check their health calmly without causing stress',
+                    fact: 'Using positive reinforcement (rewards), animals learn to cooperate voluntarily during checkups and weigh ins.'
+                },
+                {
+                    topic: 'zookeeper',
+                    q: 'What is one of the very first things zookeepers do every morning?',
+                    choices: [
+                        'Check on every animal\'s health, behavior, and habitat safety',
+                        'Open the gift shop and sell plush toys',
+                        'Paint new signs for the parking lot',
+                        'Take a two-hour nap'
+                    ],
+                    answer: 'Check on every animal\'s health, behavior, and habitat safety',
+                    fact: 'Keepers notice even tiny changes in appetite or energy, which helps catch health problems early.'
+                },
+                {
+                    topic: 'zookeeper',
+                    q: 'Besides caring for animals, how do zookeepers help zoo visitors?',
+                    choices: [
+                        'By giving talks and answering questions to teach people about wildlife',
+                        'By driving visitors home after the zoo closes',
+                        'By carrying everyone\'s backpacks',
+                        'By selling movie tickets'
+                    ],
+                    answer: 'By giving talks and answering questions to teach people about wildlife',
+                    fact: 'Education is a big part of a zookeeper\'s job—helping visitors understand how to protect animals in the wild.'
+                },
+                {
+                    topic: 'zookeeper',
+                    q: 'Why do zookeepers keep detailed daily logs and notes?',
+                    choices: [
+                        'To track what animals ate, how they acted, and share updates with vets and teammates',
+                        'To write a comic book about the zoo',
+                        'Because they are practicing their handwriting',
+                        'To remember where they parked their car'
+                    ],
+                    answer: 'To track what animals ate, how they acted, and share updates with vets and teammates',
+                    fact: 'Detailed records help the whole care team spot patterns over weeks, months, and years.'
+                },
+
+                // ===== DOLPHINS (6) =====
+                {
+                    topic: 'dolphin',
+                    q: 'Are dolphins fish or mammals?',
+                    choices: [
+                        'Mammals that breathe air through a blowhole',
+                        'Cold blooded fish with gills',
+                        'Amphibians that live on trees',
+                        'Giant reptiles'
+                    ],
+                    answer: 'Mammals that breathe air through a blowhole',
+                    fact: 'Dolphins are warm blooded marine mammals. They must swim to the surface regularly to breathe air!'
+                },
+                {
+                    topic: 'dolphin',
+                    q: 'How do dolphins find fish even in dark or muddy ocean water?',
+                    choices: [
+                        'They use echolocation by sending out clicking sounds and listening to the echoes',
+                        'They turn on glowing lights on their fins',
+                        'They ask penguins for directions',
+                        'They smell fish from 100 miles away'
+                    ],
+                    answer: 'They use echolocation by sending out clicking sounds and listening to the echoes',
+                    fact: 'Echolocation lets dolphins build a sound picture of objects, shapes, and fish hiding under sand.'
+                },
+                {
+                    topic: 'dolphin',
+                    q: 'How do dolphins sleep without drowning?',
+                    choices: [
+                        'They rest one half of their brain at a time while the other half stays alert',
+                        'They hold their breath for 12 hours straight',
+                        'They climb onto the beach every night',
+                        'They never sleep at all'
+                    ],
+                    answer: 'They rest one half of their brain at a time while the other half stays alert',
+                    fact: 'This is called unihemispheric sleep, one eye stays open to watch for predators and remind them to surface for air.'
+                },
+                {
+                    topic: 'dolphin',
+                    q: 'What is a dolphin\'s "signature whistle"?',
+                    choices: [
+                        'A unique sound that works like its own name',
+                        'A whistle used only when it is angry',
+                        'The sound of wind over the ocean',
+                        'A song taught by humans'
+                    ],
+                    answer: 'A unique sound that works like its own name',
+                    fact: 'Dolphins develop their own signature whistle as calves and can even call out to friends by copying their whistle!'
+                },
+                {
+                    topic: 'dolphin',
+                    q: 'What is a group of dolphins swimming together called?',
+                    choices: [
+                        'A pod',
+                        'A flock',
+                        'A pride',
+                        'A herd'
+                    ],
+                    answer: 'A pod',
+                    fact: 'Dolphins are very social and live in pods that hunt together, play together, and help protect baby dolphins.'
+                },
+                {
+                    topic: 'dolphin',
+                    q: 'Which surprising giant ocean animal is actually the largest member of the dolphin family?',
+                    choices: [
+                        'The orca (killer whale)',
+                        'The great white shark',
+                        'The blue whale',
+                        'The giant squid'
+                    ],
+                    answer: 'The orca (killer whale)',
+                    fact: 'Even though it is called a killer whale, the orca is scientifically the biggest species of oceanic dolphin!'
+                },
+
+                // ===== FOXES (6) =====
+                {
+                    topic: 'fox',
+                    q: 'How does a fox use its big, bushy tail (called a "brush")?',
+                    choices: [
+                        'For balance when running and as a warm blanket in cold weather',
+                        'To fly short distances over rivers',
+                        'To dig deep tunnels through solid rock',
+                        'To store extra berries for winter'
+                    ],
+                    answer: 'For balance when running and as a warm blanket in cold weather',
+                    fact: 'In winter, a sleeping fox curls up and wraps its fluffy tail over its nose and paws to stay toasty warm.'
+                },
+                {
+                    topic: 'fox',
+                    q: 'What kind of diet do most foxes have?',
+                    choices: [
+                        'Omnivores, they eat small animals, insects, berries, and fruit',
+                        'Strict herbivores that only eat grass',
+                        'They only eat saltwater fish',
+                        'They only eat tree bark'
+                    ],
+                    answer: 'Omnivores, they eat small animals, insects, berries, and fruit',
+                    fact: 'Because foxes eat so many different foods, they can survive in forests, mountains, deserts, and even cities!'
+                },
+                {
+                    topic: 'fox',
+                    q: 'How do red foxes catch mice hiding under thick snow?',
+                    choices: [
+                        'They listen carefully, leap high into the air, and pounce nose-first into the snow',
+                        'They melt the snow with warm stones',
+                        'They wait until spring for the snow to disappear',
+                        'They bark loudly until the mice run out'
+                    ],
+                    answer: 'They listen carefully, leap high into the air, and pounce nose-first into the snow',
+                    fact: 'Foxes have super sharp hearing, they can hear a tiny rodent moving under deep snow from several meters away.'
+                },
+                {
+                    topic: 'fox',
+                    q: 'Unlike wolves, how do foxes usually hunt?',
+                    choices: [
+                        'Alone, using stealth and quick pounces',
+                        'In huge packs of 30 foxes',
+                        'By building traps out of branches',
+                        'Only during the middle of hot afternoons'
+                    ],
+                    answer: 'Alone, using stealth and quick pounces',
+                    fact: 'Even though foxes belong to the dog family, they are solitary hunters with vertical slit pupils similar to cats!'
+                },
+                {
+                    topic: 'fox',
+                    q: 'What is a baby fox called?',
+                    choices: [
+                        'A kit (or cub)',
+                        'A joey',
+                        'A calf',
+                        'A chick'
+                    ],
+                    answer: 'A kit (or cub)',
+                    fact: 'Fox kits are born blind inside a cozy underground den and stay with their parents for several months to learn hunting skills.'
+                },
+                {
+                    topic: 'fox',
+                    q: 'Why does the desert living Fennec fox have giant ears?',
+                    choices: [
+                        'To release extra body heat and hear prey underground',
+                        'To fan away rain clouds',
+                        'To help it swim faster',
+                        'To scare away elephants'
+                    ],
+                    answer: 'To release extra body heat and hear prey underground',
+                    fact: 'Fennec foxes are the smallest fox species in the world, yet their ears can grow up to 15 centimeters (6 inches) long!'
+                },
+
+                // ===== KOALAS (6) =====
+                {
+                    topic: 'koala',
+                    q: 'People sometimes call koalas "koala bears," but what kind of animal are they really?',
+                    choices: [
+                        'Marsupials (pouched mammals)',
+                        'Small gray grizzly bears',
+                        'Tree climbing monkeys',
+                        'Giant squirrels'
+                    ],
+                    answer: 'Marsupials (pouched mammals)',
+                    fact: 'Koalas are marsupials related to wombats and kangaroos, not bears! Baby koalas (joeys) grow inside their mother\'s pouch.'
+                },
+                {
+                    topic: 'koala',
+                    q: 'About how many hours a day do koalas sleep or rest?',
+                    choices: [
+                        '18 to 20 hours a day',
+                        '4 to 5 hours a day',
+                        'Only 1 hour a day',
+                        'Koalas do not sleep'
+                    ],
+                    answer: '18 to 20 hours a day',
+                    fact: 'Eucalyptus leaves are tough to digest and low in energy, so koalas save energy by napping in tree forks most of the day.'
+                },
+                {
+                    topic: 'koala',
+                    q: 'Where do koalas get most of the water they need?',
+                    choices: [
+                        'From the moisture inside fresh eucalyptus leaves',
+                        'By swimming across deep rivers every morning',
+                        'From drinking ocean saltwater',
+                        'From melting snow'
+                    ],
+                    answer: 'From the moisture inside fresh eucalyptus leaves',
+                    fact: 'Koalas rarely need to climb down to drink unless it is very hot and dry, because eucalyptus leaves are full of water.'
+                },
+                {
+                    topic: 'koala',
+                    q: 'What special feature on a koala\'s front paws helps it grip slippery tree branches?',
+                    choices: [
+                        'Two opposable thumbs on each front paw',
+                        'Sticky suction cups like a frog',
+                        'Webbed toes for gliding',
+                        'Extra long feathers'
+                    ],
+                    answer: 'Two opposable thumbs on each front paw',
+                    fact: 'Having two thumbs and sharp curved claws gives koalas an awesome vice like grip while climbing and sleeping in tall trees.'
+                },
+                {
+                    topic: 'koala',
+                    q: 'In which country do wild koalas live?',
+                    choices: [
+                        'Australia',
+                        'Brazil',
+                        'Canada',
+                        'Antarctica'
+                    ],
+                    answer: 'Australia',
+                    fact: 'Wild koalas live exclusively in the eucalyptus forests of eastern and southeastern Australia.'
+                },
+                {
+                    topic: 'koala',
+                    q: 'Which surprising body feature do koalas have that looks almost identical to a human\'s?',
+                    choices: [
+                        'Fingerprints',
+                        'Beards',
+                        'Eyebrows',
+                        'Sneaker-shaped feet'
+                    ],
+                    answer: 'Fingerprints',
+                    fact: 'Koalas have ridge patterned fingerprints so similar to human fingerprints that even under a microscope they are hard to tell apart!'
+                },
+
+                // ===== PENGUINS (6) =====
+                {
+                    topic: 'penguin',
+                    q: 'Penguins are birds, so what do they use their wings for?',
+                    choices: [
+                        'Swimming fast underwater like flippers',
+                        'Flying thousands of miles south for winter',
+                        'Digging underground caves',
+                        'Climbing tall pine trees'
+                    ],
+                    answer: 'Swimming fast underwater like flippers',
+                    fact: 'Penguin wings evolved into stiff, strong flippers that let them "fly" underwater at impressive speeds!'
+                },
+                {
+                    topic: 'penguin',
+                    q: 'How does a penguin\'s black back and white belly help protect it in the ocean?',
+                    choices: [
+                        'It acts as camouflage from predators looking from above or below',
+                        'It makes them easy for tourists to spot',
+                        'It helps them glow in the dark',
+                        'It keeps snow off their feathers'
+                    ],
+                    answer: 'It acts as camouflage from predators looking from above or below',
+                    fact: 'This is called countershading: from above, their black back blends with dark water; from below, their white belly blends with the bright sky.'
+                },
+                {
+                    topic: 'penguin',
+                    q: 'How do Emperor penguins stay warm during freezing Antarctic blizzards?',
+                    choices: [
+                        'They huddle tightly together in huge groups and take turns on the outside',
+                        'They build campfires out of driftwood',
+                        'They hibernate inside snow caves for six months',
+                        'They fly to tropical islands'
+                    ],
+                    answer: 'They huddle tightly together in huge groups and take turns on the outside',
+                    fact: 'By slowly rotating from the windy outer edge to the warm center of the huddle, everyone shares the warmth!'
+                },
+                {
+                    topic: 'penguin',
+                    q: 'When an Emperor penguin egg is laid, who keeps it warm on top of their feet?',
+                    choices: [
+                        'The father penguin',
+                        'The mother penguin',
+                        'A polar bear neighbor',
+                        'They bury it in the snow'
+                    ],
+                    answer: 'The father penguin',
+                    fact: 'Emperor penguin dads balance the egg on their feet under a warm flap of skin for about two months while moms go to sea to feed.'
+                },
+                {
+                    topic: 'penguin',
+                    q: 'Why do penguins sometimes slide across the snow on their bellies?',
+                    choices: [
+                        'To travel faster and save energy (called tobogganing)',
+                        'Because they forgot how to walk',
+                        'To look for buried treasure',
+                        'To clean their feet'
+                    ],
+                    answer: 'To travel faster and save energy (called tobogganing)',
+                    fact: 'Tobogganing lets penguins zoom across flat or downhill ice using their flippers and feet to push along!'
+                },
+                {
+                    topic: 'penguin',
+                    q: 'Where do almost all wild penguin species live?',
+                    choices: [
+                        'In the Southern Hemisphere (including Antarctica, South America, Africa, and Australia)',
+                        'At the North Pole right next to polar bears',
+                        'Only inside snowy mountain forests in Europe',
+                        'In freshwater lakes across Asia'
+                    ],
+                    answer: 'In the Southern Hemisphere (including Antarctica, South America, Africa, and Australia)',
+                    fact: 'Not all penguins live in snow! Some live on sunny beaches in South Africa, Australia, and even near the equator in the Galapagos Islands.'
+                },
+
+                // ===== ZOO VISITORS (6) =====
+                {
+                    topic: 'visitor',
+                    q: 'Why shouldn\'t zoo visitors feed their own snacks (like chips or bread) to zoo animals?',
+                    choices: [
+                        'Human food can make animals very sick and mess up their careful diets',
+                        'Animals already know how to cook their own meals',
+                        'Because chips are too crunchy for lions',
+                        'Only zookeepers are allowed to eat chips'
+                    ],
+                    answer: 'Human food can make animals very sick and mess up their careful diets',
+                    fact: 'Even a small bite of human snack food can upset an animal\'s stomach or harm its health.'
+                },
+                {
+                    topic: 'visitor',
+                    q: 'Why are zoo visitors asked NOT to tap or bang on exhibit glass?',
+                    choices: [
+                        'Loud vibrations scare and stress the animals inside',
+                        'The glass will turn invisible',
+                        'It wakes up the zookeepers',
+                        'The animals will tap back too loudly'
+                    ],
+                    answer: 'Loud vibrations scare and stress the animals inside',
+                    fact: 'When visitors stay calm and quiet, shy animals feel much safer and often come closer to say hello!'
+                },
+                {
+                    topic: 'visitor',
+                    q: 'Why is it a great idea to visit a zoo early in the morning?',
+                    choices: [
+                        'Many animals are cooler, more awake, and eating breakfast',
+                        'All the animals are still asleep until 4 PM',
+                        'The zoo lets visitors drive cars inside',
+                        'Animals only come out when it rains'
+                    ],
+                    answer: 'Many animals are cooler, more awake, and eating breakfast',
+                    fact: 'In hot midday weather, many animals nap in the shade. Morning is often the liveliest time to watch them!'
+                },
+                {
+                    topic: 'visitor',
+                    q: 'Why should visitors turn off camera flash when taking pictures inside indoor exhibits?',
+                    choices: [
+                        'Bright sudden flashes can startle animals or bother sensitive eyes',
+                        'Flash photography breaks the glass',
+                        'Animals don\'t like bright colors',
+                        'Cameras don\'t work inside zoos'
+                    ],
+                    answer: 'Bright sudden flashes can startle animals or bother sensitive eyes',
+                    fact: 'Especially in dim nocturnal houses, sudden bright flashes can disrupt animals whose eyes are adapted to darkness.'
+                },
+                {
+                    topic: 'visitor',
+                    q: 'How does buying a ticket to an accredited zoo help wild animals far away?',
+                    choices: [
+                        'Part of ticket money often funds wildlife conservation, rescue, and habitat protection',
+                        'It pays for wild animals to ride airplanes',
+                        'It buys umbrellas for forest animals',
+                        'It only pays for popcorn machines'
+                    ],
+                    answer: 'Part of ticket money often funds wildlife conservation, rescue, and habitat protection',
+                    fact: 'Many modern zoos send funding and scientists around the world to protect endangered species in their native habitats.'
+                },
+                {
+                    topic: 'visitor',
+                    q: 'What should a visitor do if they accidentally drop a hat or toy into an animal habitat?',
+                    choices: [
+                        'Never climb over the fence, find a zookeeper or zoo staff member right away',
+                        'Jump in quickly to grab it yourself',
+                        'Throw a stick to pull it back out',
+                        'Ask the animal to toss it back'
+                    ],
+                    answer: 'Never climb over the fence, find a zookeeper or zoo staff member right away',
+                    fact: 'Stay safely behind railings and alert staff immediately so they can retrieve dropped items safely before an animal chews on them.'
+                },
+
+                // ===== ZOOS IN GENERAL (6) =====
+                {
+                    topic: 'zoo',
+                    q: 'What is one of the biggest goals of modern zoos today?',
+                    choices: [
+                        'Wildlife conservation, scientific research, and teaching people about animals',
+                        'Training animals to perform magic tricks',
+                        'Collecting as many concrete cages as possible',
+                        'Keeping animals hidden from scientists'
+                    ],
+                    answer: 'Wildlife conservation, scientific research, and teaching people about animals',
+                    fact: 'Modern accredited zoos focus heavily on saving endangered species and inspiring visitors to care for nature.'
+                },
+                {
+                    topic: 'zoo',
+                    q: 'Where is the oldest zoo in the world that is still open today?',
+                    choices: [
+                        'Vienna, Austria (opened in 1752)',
+                        'New York City, USA (opened in 1995)',
+                        'Tokyo, Japan (opened in 1980)',
+                        'Sydney, Australia (opened in 2001)'
+                    ],
+                    answer: 'Vienna, Austria (opened in 1752)',
+                    fact: 'Tiergarten Schonbrunn in Vienna first opened in 1752 and is over 270 years old!'
+                },
+                {
+                    topic: 'zoo',
+                    q: 'Why do modern zoos design habitats with trees, rocks, water, and hiding spots?',
+                    choices: [
+                        'To copy the animals\' natural wild environment and give them privacy and choices',
+                        'Just to make the map look more colorful',
+                        'Because concrete ran out',
+                        'So visitors can play hide and seek inside'
+                    ],
+                    answer: 'To copy the animals\' natural wild environment and give them privacy and choices',
+                    fact: 'Good habitats let animals climb, dig, swim, or rest out of sight whenever they choose.'
+                },
+                {
+                    topic: 'zoo',
+                    q: 'Why do "nocturnal houses" at zoos use very dim red or blue lighting during the day?',
+                    choices: [
+                        'So night active animals stay awake during visiting hours while visitors can still see them',
+                        'To save money on lightbulbs',
+                        'Because it looks like a disco party',
+                        'To make daytime animals fall asleep'
+                    ],
+                    answer: 'So night active animals stay awake during visiting hours while visitors can still see them',
+                    fact: 'Reversing day and night lighting lets visitors watch owls, bats, and other nocturnal creatures while they are naturally active.'
+                },
+                {
+                    topic: 'zoo',
+                    q: 'How have zoo breeding programs helped some endangered species?',
+                    choices: [
+                        'By raising healthy animals and sometimes reintroducing them safely back into the wild',
+                        'By teaching endangered animals to live in apartments',
+                        'By painting stripes on other animals',
+                        'By shrinking animals to save space'
+                    ],
+                    answer: 'By raising healthy animals and sometimes reintroducing them safely back into the wild',
+                    fact: 'Species like the California condor, Arabian oryx, and Przewalski\'s horse were saved from extinction with the help of zoo conservation programs!'
+                },
+                {
+                    topic: 'zoo',
+                    q: 'What does the word "zoo" come from?',
+                    choices: [
+                        'Short for "zoological garden" (from the Greek word "zoon," meaning animal)',
+                        'The sound of a fast cheetah zooming by',
+                        'The name of the first zookeeper in England',
+                        'An old word for "big park"'
+                    ],
+                    answer: 'Short for "zoological garden" (from the Greek word "zoon," meaning animal)',
+                    fact: 'The London Zoological Gardens opened in 1828, and visitors soon nicknamed it "the Zoo", and the name stuck worldwide!'
+                }
+            ];
+
+            function shuffleArray(arr) {
+                const copy = arr.slice();
+                for (let i = copy.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    const tmp = copy[i];
+                    copy[i] = copy[j];
+                    copy[j] = tmp;
+                }
+                return copy;
+            }
+
+            const topicSelect = document.getElementById('trivia-topic');
+            const lengthSelect = document.getElementById('trivia-length');
+            const shuffleBtn = document.getElementById('trivia-shuffle-btn');
+            const topicPill = document.getElementById('trivia-topic-pill');
+            const progressEl = document.getElementById('trivia-progress');
+            const stageEl = document.getElementById('trivia-stage');
+
+            let roundQuestions = [];
+            let qIndex = 0;
+            let score = 0;
+            let answered = false;
+
+            function startRound() {
+                const chosenTopic = topicSelect.value;
+                const pool = chosenTopic === 'all'
+                    ? TRIVIA_BANK
+                    : TRIVIA_BANK.filter(function (item) { return item.topic === chosenTopic; });
+
+                const shuffled = shuffleArray(pool);
+                const lenVal = lengthSelect.value;
+                const count = lenVal === 'all' ? shuffled.length : Math.min(Number(lenVal), shuffled.length);
+
+                roundQuestions = shuffled.slice(0, count);
+                qIndex = 0;
+                score = 0;
+                renderQuestion();
+            }
+
+            function renderQuestion() {
+                if (qIndex >= roundQuestions.length) {
+                    renderSummary();
+                    return;
+                }
+
+                answered = false;
+                const item = roundQuestions[qIndex];
+                const meta = TOPIC_META[item.topic] || TOPIC_META.zoo;
+                const shuffledChoices = shuffleArray(item.choices);
+
+                topicPill.innerHTML =
+                    '<img src="' + meta.img + '" alt="' + meta.label + '" class="pixel-art">' +
+                    '<span>Topic: ' + meta.label + '</span>';
+
+                progressEl.textContent =
+                    'Question ' + (qIndex + 1) + ' of ' + roundQuestions.length + ' \u2022 Score: ' + score;
+
+                stageEl.innerHTML =
+                    '<p class="zoo-quiz-question">' + item.q + '</p>' +
+                    '<div class="zoo-choice-list" id="trivia-choices">' +
+                        shuffledChoices.map(function (choice, i) {
+                            return '<button type="button" class="zoo-choice-btn" data-idx="' + i + '">' + choice + '</button>';
+                        }).join('') +
+                    '</div>' +
+                    '<div id="trivia-explain" class="zoo-trivia-explain"></div>' +
+                    '<div style="margin-top: 12px;">' +
+                        '<button type="button" id="trivia-next-btn" class="student-btn" style="display: none;">Next Question &rarr;</button>' +
+                    '</div>';
+
+                const explainEl = document.getElementById('trivia-explain');
+                const nextBtn = document.getElementById('trivia-next-btn');
+                const choiceBtns = stageEl.querySelectorAll('.zoo-choice-btn');
+
+                choiceBtns.forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        if (answered) return;
+                        answered = true;
+
+                        const picked = shuffledChoices[Number(btn.dataset.idx)];
+                        const isRight = picked === item.answer;
+                        if (isRight) score += 1;
+
+                        choiceBtns.forEach(function (b, idx) {
+                            b.disabled = true;
+                            const text = shuffledChoices[idx];
+                            if (text === item.answer) {
+                                b.classList.add('is-correct');
+                            } else if (b === btn) {
+                                b.classList.add('is-wrong');
+                            }
+                        });
+
+                        progressEl.textContent =
+                            'Question ' + (qIndex + 1) + ' of ' + roundQuestions.length + ' \u2022 Score: ' + score;
+
+                        explainEl.innerHTML =
+                            '<strong>' + (isRight ? 'Correct! ' : 'Not quite! ') + '</strong>' + item.fact;
+                        explainEl.classList.add('visible');
+
+                        nextBtn.textContent = qIndex === roundQuestions.length - 1
+                            ? 'See Final Score \u2192'
+                            : 'Next Question \u2192';
+                        nextBtn.style.display = 'inline-block';
+                    });
+                });
+
+                nextBtn.addEventListener('click', function () {
+                    qIndex += 1;
+                    renderQuestion();
+                });
+            }
+
+            function renderSummary() {
+                const total = roundQuestions.length;
+                const pct = total ? Math.round((score / total) * 100) : 0;
+
+                let rankTitle = 'Curious Zoo Visitor';
+                let rankImg = 'zoovisitor.png';
+                let rankMsg = 'Great start! Try another round to discover even more cool animal facts.';
+
+                if (pct >= 90) {
+                    rankTitle = 'Master Zookeeper!';
+                    rankImg = 'zookeeper.png';
+                    rankMsg = 'Incredible! You know almost everything about the animals and how zoos care for them!';
+                } else if (pct >= 70) {
+                    rankTitle = 'Clever Wildlife Expert!';
+                    rankImg = 'zoofox.png';
+                    rankMsg = 'Awesome job! You really know your zoo facts!';
+                } else if (pct >= 50) {
+                    rankTitle = 'Splashy Junior Explorer!';
+                    rankImg = 'zoodolphin.png';
+                    rankMsg = 'Nice work! Play another round to beat your score!';
+                }
+
+                topicPill.innerHTML = '<span>Round Complete!</span>';
+                progressEl.textContent = 'Final Score: ' + score + ' / ' + total + ' (' + pct + '%)';
+
+                stageEl.innerHTML =
+                    '<div class="zoo-result-card">' +
+                        '<img src="' + rankImg + '" alt="' + rankTitle + '" class="pixel-art">' +
+                        '<div>' +
+                            '<h4 style="margin: 0 0 4px 0; color: #d2c9a5; font-size: 1.2rem;">' + rankTitle + '</h4>' +
+                            '<p style="margin: 0 0 6px 0; color: #ae5d40; font-weight: bold;">Score: ' + score + ' out of ' + total + ' (' + pct + '%)</p>' +
+                            '<p style="margin: 0; color: #ab9b8e; font-size: 0.94rem; line-height: 1.5;">' + rankMsg + '</p>' +
+                        '</div>' +
+                    '</div>' +
+                    '<div style="margin-top: 14px;">' +
+                        '<button type="button" id="trivia-replay-btn" class="student-btn">Play Another Random Round</button>' +
+                    '</div>';
+
+                document.getElementById('trivia-replay-btn').addEventListener('click', startRound);
+            }
+
+            topicSelect.addEventListener('change', startRound);
+            lengthSelect.addEventListener('change', startRound);
+            shuffleBtn.addEventListener('click', startRound);
+
+            startRound();
+        })();
+    </script>
+
+</body>
+
+</html>

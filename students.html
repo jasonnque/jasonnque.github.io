@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Jason Q - Students</title>
+    <link rel="icon" type="image/png" href="favicon1.png">
+    <link rel="stylesheet" href="githubcss.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Jason Q</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="writing.html">Writing</a>
+            <a href="resume.html">Resume</a>
+            <a href="teaching.html">English Teaching</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="zookids.html">Zoo Kids</a>
+            <a href="students.html" class="active" aria-current="page">Students</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="container">
+
+                <div class="login-card">
+                    <div id="session-banner" class="session-banner">
+                        <div id="session-message" style="color: #d2c9a5;"></div>
+                        <div class="session-banner-actions">
+                            <a href="#" id="go-to-dashboard-btn" class="student-btn">Go to My Page</a>
+                            <button type="button" id="banner-logout-btn" class="student-btn student-btn-secondary">Log Out</button>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title">Student Login</h2>
+                    <p class="login-subtitle">
+                        Enter your name and password to open your personal page for stories, vocabulary cards, worksheets, games, and projects.
+                    </p>
+
+                    <form id="student-login-form" class="login-form" autocomplete="off">
+                        <div class="form-field">
+                            <label for="student-name">Student Name</label>
+                            <input type="text" id="student-name" name="student-name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="student-password">Password</label>
+                            <input type="password" id="student-password" name="student-password" placeholder="Enter your password" required>
+                        </div>
+
+                        <div id="login-error" class="login-error" role="alert">
+                            Incorrect name or password. Please try again.
+                        </div>
+
+                        <button type="submit" class="student-btn">Log In</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-item">
+                <span class="footer-label">Hosting &amp; Stack</span>
+                <p>Currently just HTML &amp; CSS as I learn and host on <a href="https://pages.github.com/">GitHub Pages</a>.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Color Palette</span>
+                <p><a href="https://lospec.com/palette-list/lost-century">Lost Century</a> from Lospec.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Typography</span>
+                <p>I will make the font, coming soon.</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-label">Art &amp; Assets</span>
+                <p>I make all the pixel art and icons in <a href="https://www.aseprite.org/">Aseprite</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="students/students-config.js"></script>
+    <script>
+        (function () {
+            const form = document.getElementById('student-login-form');
+            const nameInput = document.getElementById('student-name');
+            const passInput = document.getElementById('student-password');
+            const errorBox = document.getElementById('login-error');
+            const banner = document.getElementById('session-banner');
+            const sessionMsg = document.getElementById('session-message');
+            const goBtn = document.getElementById('go-to-dashboard-btn');
+            const logoutBtn = document.getElementById('banner-logout-btn');
+
+            // If already logged in, offer quick jump to their page
+            const current = window.StudentPortal.getSession();
+            if (current) {
+                sessionMsg.textContent = 'Currently signed in as ' + current.name + '.';
+                goBtn.href = window.StudentPortal.PORTAL_PAGE;
+                banner.classList.add('visible');
+            }
+
+            logoutBtn.addEventListener('click', function () {
+                window.StudentPortal.logout('students.html');
+            });
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                errorBox.classList.remove('visible');
+
+                const student = window.StudentPortal.login(nameInput.value, passInput.value);
+                if (!student) {
+                    errorBox.classList.add('visible');
+                    passInput.value = '';
+                    passInput.focus();
+                    return;
+                }
+
+                window.location.href = window.StudentPortal.PORTAL_PAGE;
+            });
+        })();
+    </script>
+
+</body>
+</html>

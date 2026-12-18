@@ -1,7 +1,7 @@
 
 
 <!--
-VS CODE SHORTCUTS
+VS CODE SHORTCUT
 ---------------------------
 FORMAT - SHIFT ALT F
 SEARCH ALL - CTRL SHIFT F
@@ -27,82 +27,126 @@ SEARCH ALL - CTRL SHIFT F
     <header>
         <h1>Jason Q</h1>
         <nav>
-            <a href="index.html">Home</a> |
-            <a href="writing.html">Writing</a> |
-            <a href="resume.html">Resume</a> |
-            <a href="teaching.html">English Teaching</a> |
-            <a href="skills.html">Skills</a> |
-            <a href="projects.html">Projects</a> |
-            <a href="chinese.html">中文</a> |
-            <a href="dinosaurkids.html">Dinosaur Kids</a>
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="writing.html">Writing</a>
+            <a href="resume.html">Resume</a>
+            <a href="teaching.html">English Teaching</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="zookids.html">Zoo Kids</a>
+            <a href="students.html">Students</a>
         </nav>
     </header>
 
-    <section>
-        <div class="container">
+    <main>
+        <section>
+            <div class="container">
 
-            <img src="favicon1.png" class="profile-pixel-art">
+                <div class="lang-card-wrapper">
+                    <input type="radio" name="home-lang" id="lang-en" class="lang-radio" checked>
+                    <input type="radio" name="home-lang" id="lang-cn" class="lang-radio">
 
-            <h2 class="section-title">Mawnin.</h2>
-            <p class="content">My name is Jason and this is my online space.
-                <br>
-                <br>
-                Feel free to browse around if you so choose. If you are interested in English classes or tutoring, take
-                a look at my <a href="teaching.html">English Teaching</a> page and my <a href="resume.html">Resume</a>
-                page to see if my experience, style, and philosophy are a good fit for what you are looking for.
-                <br>
-                <br>
-                Check out my <a href="skills.html">Skills</a> page where I will keep some things I am working on getting
-                better at. Or, the <a href="writing.html">Writing</a> page, where I am very much considering writing
-                short stories again.
-                <br>
-                <br>
-                If you are interested in language, I enjoy learning languages and talking about various learning methods
-                and purposes. My own methods and goals are currently very probably in the <a href="skills.html">Skills</a> page at the moment.
-                <br>
-                <br>
-                This is a work in progress and part of a learning process for me, forgive any errors you may come across
-                here. I am using this site to learn web development. Take a look at my <a href="projects.html">Projects</a> page for other programming related items I am working on.
-            </p>
-            <br>
-            <br>
+                    <div class="lang-toggle" role="group" aria-label="Language switch">
+                        <label for="lang-en" class="lang-btn lang-btn-en">EN</label>
+                        <span class="lang-sep">/</span>
+                        <label for="lang-cn" class="lang-btn lang-btn-cn">中文</label>
+                    </div>
 
-            <!--
-           
+                    <div class="home-card">
 
-            <h2 class="section-title">Contact me with the below:</h2>
+                        <img src="favicon1.png" alt="Pixel art portrait of Jason" class="profile-pixel-art">
 
-            <div class="contact-row">
-                <div class="contact-item">
-                    <p class="content">You can email me here:</p>
-                    <p class="content"><a href="mailto:jasonnq@live.com">jasonnq@live.com</a></p>
-                </div>
+                        <!-- ==================== ENGLISH VERSION ==================== -->
+                        <div class="lang-panel lang-panel-en">
+                            <h2 class="section-title">Mawnin.</h2>
+                            <p class="content">My name is Jason and this is my online space.
+                                <br>
+                                <br>
+                                Feel free to browse around if you so choose. If you are interested in English classes or tutoring, take
+                                a look at my <a href="teaching.html">English Teaching</a> page and my <a href="resume.html">Resume</a>
+                                page to see if my experience, style, and philosophy are a good fit for what you are looking for.
+                                <br>
+                                <br>
+                                Check out my <a href="skills.html">Skills</a> page where I will keep some things I am working on getting
+                                better at. Or, the <a href="writing.html">Writing</a> page, where I am very much considering writing
+                                short stories again.
+                                <br>
+                                <br>
+                                If you are interested in language, I enjoy learning languages and talking about various learning methods
+                                and purposes. My own methods and goals are currently very probably in the <a href="skills.html">Skills</a> page at the moment.
+                                <br>
+                                <br>
+                                This is a work in progress and part of a learning process for me, forgive any errors you may come across
+                                here. I am using this site to learn web development. Take a look at my <a href="projects.html">Projects</a> page for other programming related items I am working on.
+                            </p>
+                        </div>
 
-                <div class="contact-item">
-                    <p class="content">Contact me on discord:</p>
-                    <a href="https://discord.com/users/YOUR_NUMERIC_ID" target="_blank" rel="noopener" class="icon-btn"
-                        title="Discord: .hippohippo">
-                        <img src="discordicon.png" alt="Contact Jason on Discord (.hippohippo)" class="pixel-icon">
-                    </a>
-                </div>
+                        <!-- ==================== CHINESE TRANSLATION ==================== -->
+                        <!-- 
+                        
+                        <div class="lang-panel lang-panel-cn" lang="zh-Hant">
+                            <h2 class="section-title">早安。</h2>
+                            <p class="content">我叫 Jason，這裡是我的個人網站。
+                                <br>
+                                <br>
+                                如果你對英文課或家教有興趣，可以看看我的<a href="teaching.html">英文教學</a>頁面和<a href="resume.html">履歷</a>頁面，看看我的經驗、教學風格跟想法適不適合你。
+                                <br>
+                                <br>
+                                也可以看看我的<a href="skills.html">技能</a>頁面，我在那裡記錄了一些我正在努力變強的東西。或是去<a href="writing.html">寫作</a>頁面，我現在很認真在考慮重新開始寫短篇故事。
+                                <br>
+                                <br>
+                                如果你對語言有興趣，我很喜歡學語言，也很喜歡聊不同的學習方法和目的。我自己的學習方法和目標，現在應該都放在<a href="skills.html">技能</a>頁面裡。
+                                <br>
+                                <br>
+                                這個網站還在慢慢做，也是我學習的一部分，如果看到什麼錯誤請多多包涵。我用這個網站來練習做網頁，也可以去我的<a href="projects.html">作品集</a>頁面，看看我還在做哪些跟寫程式有關的東西。
+                                <br>
+                                <br>
+                                我用 <a href="https://www.pleco.com/">Pleco</a> 字典，還有我老婆也幫我。
+                            </p>
+                        </div>
 
-                <div class="contact-item">
-                    <p class="content">Add me on Line:</p>
-                    <div class="qr-frame">
-                        <img src="line-qr.jpg" class="line-qr">
+                        -->
+
+                        <!--
+                       
+
+                        <h2 class="section-title">Contact me with the below:</h2>
+
+                        <div class="contact-row">
+                            <div class="contact-item">
+                                <p class="content">You can email me here:</p>
+                                <p class="content"><a href="mailto:jasonnq@live.com">jasonnq@live.com</a></p>
+                            </div>
+
+                            <div class="contact-item">
+                                <p class="content">Contact me on discord:</p>
+                                <a href="https://discord.com/users/YOUR_NUMERIC_ID" target="_blank" rel="noopener" class="icon-btn"
+                                    title="Discord: .hippohippo">
+                                    <img src="discordicon.png" alt="Contact Jason on Discord (.hippohippo)" class="pixel-icon">
+                                </a>
+                            </div>
+
+                            <div class="contact-item">
+                                <p class="content">Add me on Line:</p>
+                                <div class="qr-frame">
+                                    <img src="line-qr.jpg" class="line-qr">
+                                </div>
+                            </div>
+                        </div>
+                         -->
+
                     </div>
                 </div>
-            </div>
-             -->
 
-        </div>
-    </section>
+            </div>
+        </section>
+    </main>
 
     <footer class="site-footer">
         <div class="footer-grid">
             <div class="footer-item">
-                <span class="footer-label">Hosting & Stack</span>
-                <p>Currently just HTML &amp; CSS as I learn and host on <a href="https://pages.github.com/">GitHub Pages.</a>.</p>
+                <span class="footer-label">Hosting &amp; Stack</span>
+                <p>Currently just HTML &amp; CSS as I learn and host on <a href="https://pages.github.com/">GitHub Pages</a>.</p>
             </div>
             <div class="footer-item">
                 <span class="footer-label">Color Palette</span>
